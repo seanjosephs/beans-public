@@ -1,0 +1,19 @@
+beans for macOS (Binary Release License)
+Copyright (c) 2026 Sean Josephs. All rights reserved.
+
+This repository distributes official compiled releases of beans for macOS.
+The underlying source code remains private and is not licensed under an open-source license.
+
+Permission is granted to download, install, and run the unmodified Beans.app /
+Beans_0.1.0_aarch64.dmg release bundle for personal, non-commercial use.
+You may share direct links to this repository or its unmodified release files.
+
+You may not:
+- Sell, rent, sublicense, or redistribute modified versions of the app.
+- Reverse engineer, decompile, or strip attribution/code signatures from the binary.
+- Use the beans name, icon, or brand assets to imply endorsement of another product.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
