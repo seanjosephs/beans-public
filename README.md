@@ -17,9 +17,10 @@
 
 ## Download (macOS Apple Silicon)
 
-- **Latest Release (recommended):** [Download `Beans_0.1.0_aarch64.dmg`](https://github.com/seanjosephs/beans-public/releases/latest/download/Beans_0.1.0_aarch64.dmg)
+- **Website & Quick-Start Bundle (recommended):** [beans.andheresmysecret.com](https://beans.andheresmysecret.com) or [Download `Beans-for-Mac.zip`](https://github.com/seanjosephs/beans-public/releases/download/v0.1.0/Beans-for-Mac.zip) (includes the `.dmg` installer + `Read Me First.pdf`)
+- **Standalone DMG:** [Download `Beans_0.1.0_aarch64.dmg`](https://github.com/seanjosephs/beans-public/releases/latest/download/Beans_0.1.0_aarch64.dmg)
 - **Direct file in this repo:** [`Beans_0.1.0_aarch64.dmg`](./Beans_0.1.0_aarch64.dmg)
-- **Checksum:** [`SHA256SUMS.txt`](./SHA256SUMS.txt)
+- **Checksums:** [`SHA256SUMS.txt`](./SHA256SUMS.txt)
 
 Requires **macOS 13.0+** on **Apple Silicon (`arm64`)**.
 
@@ -32,7 +33,7 @@ shasum -a 256 -c SHA256SUMS.txt
 ## Quick Install
 
 1. Open `Beans_0.1.0_aarch64.dmg` and drag **Beans.app** into **Applications**.
-2. On first launch, `beans` is signed with a Developer ID Application certificate (`6YJMPSZG4W`) and not yet Apple-notarized. If macOS shows a warning, right-click **Beans.app** -> **Open** (or go to **System Settings -> Privacy & Security -> Open Anyway**).
+2. Because `beans` is downloaded directly outside the Mac App Store, macOS shows a one-time confirmation the first time you open it. If macOS says **"Beans Not Opened"**, click **Done**, then go to **System Settings -> Privacy & Security -> Open Anyway** (or on older macOS, Control-click **Beans** in **Applications** and choose **Open**).
 3. Follow the guided first-launch card to enable **Accessibility** and **Screen Recording** so `beans` can physically interact with your windows and refract your desktop beneath him.
 
 Full walkthrough, troubleshooting, and uninstall steps live in [INSTALL.md](./INSTALL.md).
