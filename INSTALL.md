@@ -7,16 +7,16 @@
 
 ## Install Steps
 
-1. Download [`Beans_0.1.0_aarch64.dmg`](https://github.com/seanjosephs/beans-public/releases/latest/download/Beans_0.1.0_aarch64.dmg).
+1. Download [`Beans-for-Mac.zip`](https://github.com/seanjosephs/beans-public/releases/download/v0.1.0/Beans-for-Mac.zip) (includes the installer and `Read Me First.pdf`) or [`Beans_0.1.0_aarch64.dmg`](https://github.com/seanjosephs/beans-public/releases/latest/download/Beans_0.1.0_aarch64.dmg).
 2. Double-click the DMG to mount it, then drag **Beans.app** into your **Applications** folder.
 3. Eject the mounted DMG and launch **Beans.app** from Applications (or Spotlight).
 
-## First-Open Gatekeeper Note (`v0.1.0`)
+## First-Open Confirmation on macOS
 
-`v0.1.0` is signed with a **Developer ID Application** certificate (`SEAN DUGGAN JOSEPHS`, Team ID `6YJMPSZG4W`), and is **not yet Apple-notarized**. Because of that, macOS may show a Gatekeeper confirmation dialog the first time you open it:
+Because `beans` is distributed directly outside the Mac App Store, macOS asks once to confirm opening it:
 
-- Right-click (or Control-click) **Beans.app** in **Applications** and choose **Open**, then click **Open** in the dialog.
-- If macOS blocks launch directly, open **System Settings -> Privacy & Security**, scroll down to the `Beans.app` notice, and click **Open Anyway**.
+- Open **Beans** from **Applications**. If macOS says **"Beans Not Opened"**, click **Done** (not Move to Trash), then open **System Settings -> Privacy & Security**, scroll down, and click **Open Anyway** next to Beans.
+- On macOS 13 or 14: Control-click (or right-click) **Beans** in **Applications**, choose **Open**, and click **Open** in the dialog.
 
 ## First-Launch Permissions
 
